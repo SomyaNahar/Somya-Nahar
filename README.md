@@ -1,4 +1,4 @@
-Hi, i am somya nahar.
+Hi, i am Somya Nahar.
 
 <img width="50" height="75" alt="image" src="https://github.com/user-attachments/assets/f615d662-0ffe-4371-8d7d-a43137f2d601" />
 
